@@ -1,0 +1,20 @@
+# Claude Code
+.claude/
+
+# Büyük veri dosyaları
+data/creditcard.csv
+data/creditcard_clean.csv
+data/*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
